@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Francesco Paolo Conforto · Cybersecurity Engineer</title>
+<meta name="description" content="Francesco Paolo Conforto — Cybersecurity Engineer (MSc Politecnico di Torino). Cyber Threat Intelligence, LLMs for security, offensive security.">
+<style>
+  :root {
+    --bg: #fafaf9;
+    --text: #1c1917;
+    --muted: #57534e;
+    --line: #e7e5e4;
+    --accent: #1d4ed8;
+    --chip: #f0efed;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(250,250,249,.92);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap { display: flex; gap: 22px; align-items: center; height: 56px; overflow-x: auto; white-space: nowrap; }
+  nav .name { font-weight: 650; margin-right: auto; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
+  nav a:hover { color: var(--text); }
+  header { padding: 88px 0 56px; }
+  h1 { font-size: 42px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.02em; }
+  .role { font-size: 20px; color: var(--muted); margin: 0 0 24px; }
+  .lead { font-size: 18px; max-width: 640px; margin: 0 0 28px; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block; padding: 9px 18px; border-radius: 8px;
+    border: 1px solid var(--line); color: var(--text); text-decoration: none;
+    font-size: 15px; font-weight: 550; background: #fff;
+  }
+  .btn.primary { background: var(--text); color: #fff; border-color: var(--text); }
+  .btn:hover { border-color: var(--muted); }
+  section { padding: 48px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 28px; font-weight: 650; }
+  h3 { font-size: 21px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .meta { color: var(--muted); font-size: 15px; margin: 0 0 14px; }
+  .item + .item { margin-top: 40px; }
+  ul { padding-left: 20px; margin: 10px 0 0; }
+  li + li { margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .chip { background: var(--chip); border-radius: 999px; padding: 3px 12px; font-size: 14px; color: var(--muted); }
+  .skills { display: grid; grid-template-columns: 180px 1fr; gap: 14px 24px; }
+  .skills dt { font-weight: 600; }
+  .skills dd { margin: 0; color: var(--muted); }
+  a { color: var(--accent); }
+  footer { padding: 40px 0 64px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  @media (max-width: 600px) {
+    header { padding: 56px 0 40px; }
+    h1 { font-size: 32px; }
+    .skills { grid-template-columns: 1fr; gap: 4px; }
+    .skills dd { margin-bottom: 12px; }
+    nav a:not(.name) { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <span class="name">F. P. Conforto</span>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <header>
+    <h1>Francesco Paolo Conforto</h1>
+    <p class="role">Cybersecurity Engineer · Cyber Threat Intelligence · LLMs for Security · Offensive Security</p>
+    <p class="lead">
+      I hold an MSc in Cybersecurity Engineering from Politecnico di Torino (110/110 cum laude, December 2026).
+      I'm passionate about LLMs, offensive security, threat intelligence and network security.
+    </p>
+    <div class="links">
+      <a class="btn primary" href="https://www.linkedin.com/in/francesco-paolo-conforto/">LinkedIn</a>
+      <a class="btn" href="https://github.com/ciccioconf01">GitHub</a>
+      <a class="btn" href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="item">
+      <h3>LLMs for Tactical TTP Prediction in Cyber Threat Intelligence</h3>
+      <p class="meta">MSc thesis · Politecnico di Torino · 2026 · Supervisor: Prof. Fulvio Valenza</p>
+      <p>
+        Can a model anticipate an attacker's next move? Given the techniques already observed in an intrusion,
+        the thesis predicts the next MITRE ATT&amp;CK technique and generates a description of the next attack step.
+      </p>
+      <ul>
+        <li>Built a dataset of about 1,500 real attack campaigns from public CTI reports, using an LLM-based extraction pipeline mapped to MITRE ATT&amp;CK</li>
+        <li>Compared RNN baselines, encoder models (BERT, RoBERTa, DeBERTa, ModernBERT, SecureBERT) and decoder LLMs (Mistral, Qwen, Gemma, LLaMA, Foundation-Sec)</li>
+        <li>Fine-tuned LLMs with LoRA and full fine-tuning on an HPC cluster (NVIDIA H200/A100 GPUs, SLURM)</li>
+        <li>Key findings: fine-tuned models outperform statistical baselines and learn to partially anticipate the attacker's next moves; decoder-based classifiers outperform encoders</li>
+      </ul>
+      <div class="chips">
+        <span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">Hugging Face</span>
+        <span class="chip">LoRA</span><span class="chip">MITRE ATT&amp;CK</span><span class="chip">HPC / SLURM</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <h3>Formal verification and exploitation of the Uptane automotive OTA framework</h3>
+      <p class="meta">Course project · Security Verification and Testing · Politecnico di Torino · 2026</p>
+      <p>
+        Uptane secures over-the-air software updates for vehicles. Starting from a ProVerif model that found an
+        integrity gap in the standard, the project checked whether the flaw can actually be exploited.
+      </p>
+      <ul>
+        <li>Studied the Uptane/TUF metadata hierarchy and the ProVerif attack trace: the Snapshot metadata is not required to hash the Targets metadata, so a stolen Targets key is enough to install arbitrary software</li>
+        <li>Audited the official OTA Community Edition (Aktualizr client) with a man-in-the-middle setup: the flaw is mitigated there, and becomes exploitable once that single hash check is disabled</li>
+        <li>Built a Python simulator of the full Uptane ecosystem that follows the official specification (Ed25519, SHA-256, TCP), plus a MitM proof of concept that makes both ECUs install malicious firmware</li>
+        <li>Proposed making the Snapshot-to-Targets hash binding mandatory in the standard</li>
+      </ul>
+      <div class="chips">
+        <span class="chip">ProVerif</span><span class="chip">Formal verification</span><span class="chip">Python</span>
+        <span class="chip">MitM</span><span class="chip">Ed25519 / SHA-256</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <h3>Structure-aware fuzzer for automotive networks (CAN &amp; LIN)</h3>
+      <p class="meta">Internship project · Drivesec · 2023</p>
+      <p>
+        A "smart" fuzzer that uses DBC network descriptions to generate meaningful test cases for vehicle ECUs,
+        instead of sending random data.
+      </p>
+      <ul>
+        <li>Generates valid, malformed, out-of-range, wrong-DLC and endianness-swapped CAN messages from DBC files</li>
+        <li>Monitors the bus in real time to detect error frames and ECU state changes, narrowing down the triggering messages</li>
+        <li>On a real ECU, found a message that bypassed the application checksum check and triggered the indicators and door unlock</li>
+        <li>Extended to the LIN protocol: tests on a rain sensor triggered unintended wiper activation</li>
+      </ul>
+      <div class="chips">
+        <span class="chip">Python</span><span class="chip">SocketCAN</span><span class="chip">can-utils</span>
+        <span class="chip">cantools</span><span class="chip">CAN / LIN</span><span class="chip">Linux</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="item">
+      <h3>Automotive Penetration Tester (Intern)</h3>
+      <p class="meta">Drivesec · Turin · Feb 2023 – May 2023</p>
+      <p>
+        Security testing of automotive ECUs: designed and developed the structure-aware CAN/LIN fuzzer described above
+        and used it to find vulnerabilities on real vehicle components.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Offensive security</dt>
+      <dd>Penetration testing, binary exploitation (ROP, heap), web security (XSS, file upload), fuzzing, reverse engineering, CTFs</dd>
+      <dt>Threat intelligence</dt>
+      <dd>Cyber threat intelligence, MITRE ATT&amp;CK, incident response, digital forensics</dd>
+      <dt>AI / ML</dt>
+      <dd>LLM fine-tuning (LoRA, full), NLP, deep learning, PyTorch, Hugging Face Transformers</dd>
+      <dt>Systems &amp; networks</dt>
+      <dd>Network and cloud security, hardware and wireless security, automotive security (CAN, LIN, OTA updates), cryptography, formal verification (ProVerif)</dd>
+      <dt>Tools</dt>
+      <dd>Python, C, Linux (Kali), pwntools, GDB, Ghidra, Git, SLURM / HPC</dd>
+      <dt>Languages</dt>
+      <dd>Italian (native), English (B2, IELTS)</dd>
+    </dl>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="item">
+      <h3>MSc in Cybersecurity Engineering</h3>
+      <p class="meta">Politecnico di Torino · 2024 – 2026 · 110/110 cum laude</p>
+    </div>
+    <div class="item">
+      <h3>BSc in Computer Engineering</h3>
+      <p class="meta">Politecnico di Torino · 2020 – 2023 · 107/110</p>
+    </div>
+    <div class="item">
+      <h3>Certifications</h3>
+      <p class="meta">Thales CipherTrust DSP Professional Engineer (2025) · Security Soft Start, ONstairs (2024)</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      I'm open to roles in LLMs, threat intelligence, security research and offensive security.
+      The best way to reach me is on <a href="https://www.linkedin.com/in/francesco-paolo-conforto/">LinkedIn</a>.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Francesco Paolo Conforto · Turin, Italy</div>
+</footer>
+
+</body>
+</html>
